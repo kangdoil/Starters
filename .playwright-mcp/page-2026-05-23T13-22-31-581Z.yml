@@ -1,0 +1,115 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Next.js Starter Kit" [ref=e4] [cursor=pointer]:
+        - /url: /
+        - img [ref=e5]
+        - generic [ref=e7]: Next.js Starter Kit
+      - navigation [ref=e8]:
+        - link "Home" [ref=e9] [cursor=pointer]:
+          - /url: /
+        - link "Dashboard" [ref=e10] [cursor=pointer]:
+          - /url: /dashboard
+        - link "Showcase" [ref=e11] [cursor=pointer]:
+          - /url: /showcase
+        - link "예제 모음" [ref=e12] [cursor=pointer]:
+          - /url: /examples
+      - button "테마 전환" [ref=e14] [cursor=pointer]:
+        - img
+  - main [ref=e15]:
+    - generic [ref=e16]:
+      - generic [ref=e18]:
+        - generic [ref=e19]: 예제 모음
+        - heading "실전 예제로 배우는 모던 Next.js 패턴" [level=1] [ref=e20]:
+          - text: 실전 예제로 배우는
+          - text: 모던 Next.js 패턴
+        - paragraph [ref=e21]:
+          - text: 컴포넌트 사용법부터 데이터 페칭, 성능 최적화까지
+          - text: 바로 가져다 쓸 수 있는 예제 모음입니다.
+      - generic [ref=e24]:
+        - generic [ref=e25]:
+          - generic [ref=e26]:
+            - generic [ref=e27]:
+              - img [ref=e29]
+              - generic [ref=e33]: UI
+            - generic [ref=e34]: 컴포넌트 쇼케이스
+          - generic [ref=e35]:
+            - generic [ref=e36]: 버튼, 인풋, 모달, 테이블 등 모든 UI 컴포넌트의 동작을 직접 확인하고 복사 가능한 코드 예제를 살펴보세요.
+            - link "예제 보기" [ref=e37] [cursor=pointer]:
+              - /url: /examples/components
+              - text: 예제 보기
+              - img
+        - generic [ref=e38]:
+          - generic [ref=e39]:
+            - generic [ref=e40]:
+              - img [ref=e42]
+              - generic [ref=e44]: Form
+            - generic [ref=e45]: 폼 예제
+          - generic [ref=e46]:
+            - generic [ref=e47]: React Hook Form과 Zod를 활용한 유효성 검사, 다단계 폼, 동적 필드 등 다양한 폼 구현 패턴을 확인하세요.
+            - link "예제 보기" [ref=e48] [cursor=pointer]:
+              - /url: /examples/forms
+              - text: 예제 보기
+              - img
+        - generic [ref=e49]:
+          - generic [ref=e50]:
+            - generic [ref=e51]:
+              - img [ref=e53]
+              - generic [ref=e57]: Layout
+            - generic [ref=e58]: 레이아웃 예제
+          - generic [ref=e59]:
+            - generic [ref=e60]: 사이드바, 그리드, 카드 배열 등 다양한 레이아웃 구조와 모바일·태블릿·데스크톱 반응형 패턴을 확인하세요.
+            - link "예제 보기" [ref=e61] [cursor=pointer]:
+              - /url: /examples/layouts
+              - text: 예제 보기
+              - img
+        - generic [ref=e62]:
+          - generic [ref=e63]:
+            - generic [ref=e64]:
+              - img [ref=e66]
+              - generic [ref=e71]: Data
+            - generic [ref=e72]: 데이터 페칭
+          - generic [ref=e73]:
+            - generic [ref=e74]: Server Component fetch, SWR, React Query를 이용한 API 호출과 로딩 상태, 에러 처리 등 데이터 관리 예제를 확인하세요.
+            - link "예제 보기" [ref=e75] [cursor=pointer]:
+              - /url: /examples/data-fetching
+              - text: 예제 보기
+              - img
+        - generic [ref=e76]:
+          - generic [ref=e77]:
+            - generic [ref=e78]:
+              - img [ref=e80]
+              - generic [ref=e83]: Config
+            - generic [ref=e84]: 설정 및 최적화
+          - generic [ref=e85]:
+            - generic [ref=e86]: 이미지 최적화, 메타데이터 SEO 설정, PWA manifest 구성 등 프로덕션 환경을 위한 설정 예제를 확인하세요.
+            - link "예제 보기" [ref=e87] [cursor=pointer]:
+              - /url: /examples/optimization
+              - text: 예제 보기
+              - img
+        - generic [ref=e88]:
+          - generic [ref=e89]:
+            - generic [ref=e90]:
+              - img [ref=e92]
+              - generic [ref=e94]: Hooks
+            - generic [ref=e95]: usehooks-ts 예제
+          - generic [ref=e96]:
+            - generic [ref=e97]: useLocalStorage, useDebounce, useIntersectionObserver 등 usehooks-ts 라이브러리의 다양한 훅 사용법과 실용적인 예제를 확인하세요.
+            - link "예제 보기" [ref=e98] [cursor=pointer]:
+              - /url: /examples/usehooks
+              - text: 예제 보기
+              - img
+  - contentinfo [ref=e99]:
+    - generic [ref=e100]:
+      - generic [ref=e101]:
+        - img [ref=e102]
+        - generic [ref=e104]: Next.js Starter Kit
+      - generic [ref=e105]:
+        - link "GitHub" [ref=e106] [cursor=pointer]:
+          - /url: https://github.com
+        - link "Docs" [ref=e107] [cursor=pointer]:
+          - /url: /showcase
+      - paragraph [ref=e108]: © 2026 Next.js Starter Kit. MIT License.
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e114] [cursor=pointer]:
+    - img [ref=e115]

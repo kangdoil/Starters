@@ -1,0 +1,118 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Next.js Starter Kit" [ref=e4] [cursor=pointer]:
+        - /url: /
+        - img [ref=e5]
+        - generic [ref=e7]: Next.js Starter Kit
+      - navigation [ref=e8]:
+        - link "Home" [ref=e9] [cursor=pointer]:
+          - /url: /
+        - link "Dashboard" [ref=e10] [cursor=pointer]:
+          - /url: /dashboard
+        - link "Showcase" [ref=e11] [cursor=pointer]:
+          - /url: /showcase
+        - link "예제 모음" [ref=e12] [cursor=pointer]:
+          - /url: /examples
+      - button "테마 전환" [ref=e14] [cursor=pointer]:
+        - img
+  - main [ref=e15]:
+    - generic [ref=e16]:
+      - generic [ref=e17]:
+        - link "예제 모음으로" [ref=e18] [cursor=pointer]:
+          - /url: /examples
+          - img
+          - text: 예제 모음으로
+        - generic [ref=e19]: Layout
+        - heading "레이아웃 예제" [level=1] [ref=e20]
+        - paragraph [ref=e21]: 사이드바, 그리드, 카드 배열 등 다양한 레이아웃 구조와 모바일·태블릿·데스크톱 반응형 패턴을 확인하세요.
+      - generic [ref=e22]:
+        - generic [ref=e23]:
+          - generic [ref=e24]:
+            - heading "사이드바 레이아웃" [level=2] [ref=e25]
+            - paragraph [ref=e26]: flex를 활용한 사이드바 + 본문 구조입니다. 모바일에서는 사이드바가 상단으로 이동합니다.
+          - generic [ref=e29]:
+            - complementary [ref=e30]:
+              - paragraph [ref=e31]: 사이드바
+              - navigation [ref=e32]:
+                - generic [ref=e33]: 대시보드
+                - generic [ref=e34]: 사용자
+                - generic [ref=e35]: 설정
+                - generic [ref=e36]: 도움말
+            - main [ref=e37]:
+              - paragraph [ref=e38]: 본문 영역
+              - paragraph [ref=e39]: flex-1로 남은 공간을 모두 채웁니다. 사이드바의 너비는 고정(w-48)이고, 본문은 가변 너비를 갖습니다.
+        - generic [ref=e45]:
+          - generic [ref=e46]:
+            - heading "그리드 레이아웃" [level=2] [ref=e47]
+            - paragraph [ref=e48]: CSS Grid를 활용한 반응형 카드 그리드입니다. 화면 크기에 따라 열 수가 자동 조정됩니다.
+          - generic [ref=e50]:
+            - generic [ref=e51]:
+              - paragraph [ref=e52]: 1열 (모바일) → 2열 (sm) → 4열 (lg)
+              - generic [ref=e53]:
+                - generic [ref=e54]:
+                  - generic [ref=e55]: 주문
+                  - generic [ref=e56]: col 1
+                - generic [ref=e57]:
+                  - generic [ref=e58]: 사용자
+                  - generic [ref=e59]: col 2
+                - generic [ref=e60]:
+                  - generic [ref=e61]: 매출
+                  - generic [ref=e62]: col 3
+                - generic [ref=e63]:
+                  - generic [ref=e64]: 방문자
+                  - generic [ref=e65]: col 4
+            - generic [ref=e66]:
+              - paragraph [ref=e67]: 1열 (모바일) → 2열 (sm) → 3열 (lg)
+              - generic [ref=e68]:
+                - generic [ref=e69]: item 1
+                - generic [ref=e70]: item 2
+                - generic [ref=e71]: item 3
+                - generic [ref=e72]: item 4
+                - generic [ref=e73]: item 5
+                - generic [ref=e74]: item 6
+        - generic [ref=e75]:
+          - generic [ref=e76]:
+            - heading "카드 레이아웃" [level=2] [ref=e77]
+            - paragraph [ref=e78]: shadcn/ui Card 컴포넌트를 활용한 정보 카드 배열입니다.
+          - generic [ref=e80]:
+            - generic [ref=e81]:
+              - generic [ref=e82]:
+                - generic [ref=e83]: 기본
+                - generic [ref=e84]: 기본 카드
+              - generic [ref=e86]: CardHeader, CardTitle, CardContent, CardDescription으로 구성됩니다.
+            - generic [ref=e87]:
+              - generic [ref=e88]:
+                - generic [ref=e89]: 강조
+                - generic [ref=e90]: 강조 카드
+              - generic [ref=e92]: border-primary와 bg-primary로 시각적 강조를 표현합니다.
+            - generic [ref=e93]:
+              - generic [ref=e94]:
+                - generic [ref=e95]: 액션
+                - generic [ref=e96]: 액션 카드
+              - generic [ref=e98]: CardFooter에 버튼 등 액션 요소를 배치합니다.
+        - generic [ref=e99]:
+          - generic [ref=e100]:
+            - heading "반응형 컨테이너" [level=2] [ref=e101]
+            - paragraph [ref=e102]: max-w 유틸리티로 콘텐츠 최대 너비를 제한합니다. mx-auto로 중앙 정렬을 적용합니다.
+          - generic [ref=e104]:
+            - generic [ref=e105]: max-w-sm384px
+            - generic [ref=e106]: max-w-md448px
+            - generic [ref=e107]: max-w-lg512px
+            - generic [ref=e108]: max-w-xl576px
+            - generic [ref=e109]: max-w-2xl672px
+            - generic [ref=e110]: max-w-4xl896px
+  - contentinfo [ref=e111]:
+    - generic [ref=e112]:
+      - generic [ref=e113]:
+        - img [ref=e114]
+        - generic [ref=e116]: Next.js Starter Kit
+      - generic [ref=e117]:
+        - link "GitHub" [ref=e118] [cursor=pointer]:
+          - /url: https://github.com
+        - link "Docs" [ref=e119] [cursor=pointer]:
+          - /url: /showcase
+      - paragraph [ref=e120]: © 2026 Next.js Starter Kit. MIT License.
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e126] [cursor=pointer]:
+    - img [ref=e127]

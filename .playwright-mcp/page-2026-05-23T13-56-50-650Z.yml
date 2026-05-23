@@ -1,0 +1,163 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Next.js Starter Kit" [ref=e4] [cursor=pointer]:
+        - /url: /
+        - img [ref=e5]
+        - generic [ref=e7]: Next.js Starter Kit
+      - navigation [ref=e8]:
+        - link "Home" [ref=e9] [cursor=pointer]:
+          - /url: /
+        - link "Dashboard" [ref=e10] [cursor=pointer]:
+          - /url: /dashboard
+        - link "Showcase" [ref=e11] [cursor=pointer]:
+          - /url: /showcase
+        - link "예제 모음" [ref=e12] [cursor=pointer]:
+          - /url: /examples
+      - button "테마 전환" [ref=e14] [cursor=pointer]:
+        - img
+  - main [ref=e15]:
+    - generic [ref=e16]:
+      - generic [ref=e17]:
+        - heading "컴포넌트 Showcase" [level=1] [ref=e18]
+        - paragraph [ref=e19]: shadcn/ui 컴포넌트 모음. 복사해서 바로 사용하세요.
+      - generic [ref=e20]:
+        - generic [ref=e21]:
+          - generic [ref=e22]:
+            - heading "Button" [level=2] [ref=e23]
+            - paragraph [ref=e24]: 다양한 variant와 size를 제공합니다.
+          - generic [ref=e26]:
+            - generic [ref=e27]:
+              - button "Default" [ref=e28] [cursor=pointer]
+              - button "Secondary" [ref=e29] [cursor=pointer]
+              - button "Outline" [ref=e30] [cursor=pointer]
+              - button "Ghost" [ref=e31] [cursor=pointer]
+              - button "Destructive" [ref=e32] [cursor=pointer]
+              - button "Link" [ref=e33] [cursor=pointer]
+            - generic [ref=e34]:
+              - button "Small" [ref=e35] [cursor=pointer]
+              - button "Default" [ref=e36] [cursor=pointer]
+              - button "Large" [ref=e37] [cursor=pointer]
+              - button "알림" [ref=e38] [cursor=pointer]:
+                - img
+              - button "Disabled" [disabled]
+        - generic [ref=e39]:
+          - generic [ref=e40]:
+            - heading "Badge" [level=2] [ref=e41]
+            - paragraph [ref=e42]: 상태 및 레이블 표시에 사용합니다.
+          - generic [ref=e44]:
+            - generic [ref=e45]: Default
+            - generic [ref=e46]: Secondary
+            - generic [ref=e47]: Outline
+            - generic [ref=e48]: Destructive
+            - generic [ref=e49]: 성공
+            - generic [ref=e50]: 경고
+        - generic [ref=e51]:
+          - generic [ref=e52]:
+            - heading "Card" [level=2] [ref=e53]
+            - paragraph [ref=e54]: 컨텐츠를 담는 컨테이너 컴포넌트입니다.
+          - generic [ref=e56]:
+            - generic [ref=e57]:
+              - generic [ref=e58]:
+                - generic [ref=e59]: 프로젝트 A
+                - generic [ref=e60]: 웹 애플리케이션 리뉴얼 프로젝트
+              - paragraph [ref=e62]: Next.js와 TypeScript를 활용한 풀스택 웹 애플리케이션 개발 프로젝트입니다.
+              - generic [ref=e63]:
+                - generic [ref=e64]: 진행 중
+                - button "자세히 보기" [ref=e65] [cursor=pointer]
+            - generic [ref=e66]:
+              - generic [ref=e68]:
+                - generic [ref=e69]:
+                  - generic [ref=e70]: 통계
+                  - generic [ref=e71]: 이번 달 요약
+                - generic [ref=e72]:
+                  - img
+                  - text: 완료
+              - generic [ref=e73]:
+                - generic [ref=e74]:
+                  - generic [ref=e75]: 배포 횟수
+                  - generic [ref=e76]: 24회
+                - generic [ref=e77]:
+                  - generic [ref=e78]: 해결된 이슈
+                  - generic [ref=e79]: 137개
+                - generic [ref=e80]:
+                  - generic [ref=e81]: 코드 리뷰
+                  - generic [ref=e82]: 58건
+        - generic [ref=e83]:
+          - generic [ref=e84]:
+            - heading "Input & Label" [level=2] [ref=e85]
+            - paragraph [ref=e86]: 폼 입력 컴포넌트입니다.
+          - generic [ref=e88]:
+            - generic [ref=e89]:
+              - generic [ref=e90]: 이메일
+              - textbox "이메일" [ref=e91]:
+                - /placeholder: example@email.com
+            - generic [ref=e92]:
+              - generic [ref=e93]: 비밀번호
+              - textbox "비밀번호" [ref=e94]:
+                - /placeholder: ••••••••
+            - generic [ref=e95]:
+              - generic [ref=e96]: 비활성 입력
+              - textbox "비활성 입력" [disabled]:
+                - /placeholder: 비활성 상태
+            - generic [ref=e97]:
+              - generic [ref=e98]: 검색
+              - searchbox "검색" [ref=e99]
+        - generic [ref=e100]:
+          - generic [ref=e101]:
+            - heading "Tabs" [level=2] [ref=e102]
+            - paragraph [ref=e103]: 탭 기반 컨텐츠 전환 컴포넌트입니다.
+          - generic [ref=e105]:
+            - tablist [ref=e106]:
+              - tab "계정 설정" [selected] [ref=e107] [cursor=pointer]
+              - tab "보안" [ref=e108] [cursor=pointer]
+              - tab "알림" [ref=e109] [cursor=pointer]
+            - tabpanel "계정 설정" [ref=e110]:
+              - generic [ref=e111]:
+                - generic [ref=e112]: 이름
+                - textbox [ref=e113]: 홍길동
+              - generic [ref=e114]:
+                - generic [ref=e115]: 이메일
+                - textbox [ref=e116]: hong@example.com
+              - button "저장" [ref=e117] [cursor=pointer]
+        - generic [ref=e118]:
+          - generic [ref=e119]:
+            - heading "Avatar" [level=2] [ref=e120]
+            - paragraph [ref=e121]: 사용자 프로필 이미지 컴포넌트입니다.
+          - generic [ref=e123]:
+            - generic [ref=e125]: 김민
+            - generic [ref=e127]: 이서
+            - generic [ref=e129]: 박지
+            - generic [ref=e131]: JD
+        - generic [ref=e132]:
+          - generic [ref=e133]:
+            - heading "Dropdown Menu" [level=2] [ref=e134]
+            - paragraph [ref=e135]: 컨텍스트 메뉴 컴포넌트입니다.
+          - button "김민 내 계정" [ref=e137] [cursor=pointer]:
+            - generic [ref=e139]: 김민
+            - text: 내 계정
+            - img
+        - generic [ref=e140]:
+          - generic [ref=e141]:
+            - heading "Toast (Sonner)" [level=2] [ref=e142]
+            - paragraph [ref=e143]: 알림 토스트 컴포넌트입니다. 버튼을 클릭해보세요.
+          - generic [ref=e145]:
+            - button "기본 토스트" [ref=e146] [cursor=pointer]
+            - button "성공" [ref=e147] [cursor=pointer]
+            - button "오류" [ref=e148] [cursor=pointer]
+            - button "경고" [ref=e149] [cursor=pointer]
+            - button "정보 (설명 포함)" [ref=e150] [cursor=pointer]
+  - contentinfo [ref=e151]:
+    - generic [ref=e152]:
+      - generic [ref=e153]:
+        - img [ref=e154]
+        - generic [ref=e156]: Next.js Starter Kit
+      - generic [ref=e157]:
+        - link "GitHub" [ref=e158] [cursor=pointer]:
+          - /url: https://github.com
+        - link "Docs" [ref=e159] [cursor=pointer]:
+          - /url: /showcase
+      - paragraph [ref=e160]: © 2026 Next.js Starter Kit. MIT License.
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e166] [cursor=pointer]:
+    - img [ref=e167]

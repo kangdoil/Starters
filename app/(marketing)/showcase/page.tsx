@@ -15,8 +15,8 @@ import {
 import { Badge } from '@/components/ui/badge';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
-import { Separator } from '@/components/ui/separator';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
+import { Section } from '@/components/examples/section';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import {
   DropdownMenu,
@@ -26,29 +26,6 @@ import {
   DropdownMenuSeparator,
   DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu';
-
-function Section({
-  title,
-  description,
-  children,
-}: {
-  title: string;
-  description?: string;
-  children: React.ReactNode;
-}) {
-  return (
-    <section className='space-y-4'>
-      <div>
-        <h2 className='font-heading text-xl font-semibold tracking-tight'>{title}</h2>
-        {description && (
-          <p className='mt-1 text-sm text-muted-foreground'>{description}</p>
-        )}
-      </div>
-      <Separator />
-      <div>{children}</div>
-    </section>
-  );
-}
 
 export default function ShowcasePage() {
   const [inputValue, setInputValue] = useState('');

@@ -1,0 +1,190 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Next.js Starter Kit" [ref=e4] [cursor=pointer]:
+        - /url: /
+        - img [ref=e5]
+        - generic [ref=e7]: Next.js Starter Kit
+      - navigation [ref=e8]:
+        - link "Home" [ref=e9] [cursor=pointer]:
+          - /url: /
+        - link "Dashboard" [ref=e10] [cursor=pointer]:
+          - /url: /dashboard
+        - link "Showcase" [ref=e11] [cursor=pointer]:
+          - /url: /showcase
+        - link "예제 모음" [ref=e12] [cursor=pointer]:
+          - /url: /examples
+      - button "테마 전환" [ref=e14] [cursor=pointer]:
+        - img
+  - main [ref=e15]:
+    - generic [ref=e16]:
+      - generic [ref=e17]:
+        - link "예제 모음으로" [ref=e18] [cursor=pointer]:
+          - /url: /examples
+          - img
+          - text: 예제 모음으로
+        - generic [ref=e19]: UI
+        - heading "컴포넌트 쇼케이스" [level=1] [ref=e20]
+        - paragraph [ref=e21]: shadcn/ui 기반의 모든 UI 컴포넌트 동작을 확인하고 코드 예제를 살펴보세요.
+      - generic [ref=e22]:
+        - generic [ref=e23]:
+          - generic [ref=e24]:
+            - heading "Button" [level=2] [ref=e25]
+            - paragraph [ref=e26]: 다양한 variant와 size를 지원합니다. 링크로 사용하려면 asChild + Link를 조합합니다.
+          - generic [ref=e28]:
+            - generic [ref=e29]:
+              - button "Default" [ref=e30] [cursor=pointer]
+              - button "Secondary" [ref=e31] [cursor=pointer]
+              - button "Outline" [ref=e32] [cursor=pointer]
+              - button "Ghost" [ref=e33] [cursor=pointer]
+              - button "Destructive" [ref=e34] [cursor=pointer]
+              - button "Link" [ref=e35] [cursor=pointer]
+            - generic [ref=e36]:
+              - button "Small" [ref=e37] [cursor=pointer]
+              - button "Default" [ref=e38] [cursor=pointer]
+              - button "Large" [ref=e39] [cursor=pointer]
+              - button [ref=e40] [cursor=pointer]:
+                - img
+            - generic [ref=e41]:
+              - button "비활성화" [disabled]
+              - button "아이콘 포함" [ref=e42] [cursor=pointer]:
+                - img
+                - text: 아이콘 포함
+              - button "아이콘 포함" [ref=e43] [cursor=pointer]:
+                - img
+                - text: 아이콘 포함
+        - generic [ref=e44]:
+          - generic [ref=e45]:
+            - heading "Badge" [level=2] [ref=e46]
+            - paragraph [ref=e47]: 상태나 카테고리를 표시합니다. 작은 라벨이 필요할 때 사용합니다.
+          - generic [ref=e49]:
+            - generic [ref=e50]: Default
+            - generic [ref=e51]: Secondary
+            - generic [ref=e52]: Outline
+            - generic [ref=e53]: Destructive
+            - generic [ref=e54]: 성공
+            - generic [ref=e55]: 경고
+            - generic [ref=e56]: 정보
+        - generic [ref=e57]:
+          - generic [ref=e58]:
+            - heading "Card" [level=2] [ref=e59]
+            - paragraph [ref=e60]: 정보를 그룹화하는 컨테이너입니다. Header, Content, Footer로 구성됩니다.
+          - generic [ref=e62]:
+            - generic [ref=e63]:
+              - generic [ref=e64]:
+                - generic [ref=e65]: 기본 카드
+                - generic [ref=e66]: CardDescription으로 부제목을 표시합니다.
+              - paragraph [ref=e68]: CardContent 영역의 본문 내용입니다.
+            - generic [ref=e69]:
+              - generic [ref=e70]:
+                - generic [ref=e71]: 총 매출
+                - img [ref=e72]
+              - generic [ref=e74]:
+                - paragraph [ref=e75]: ₩4,521,000
+                - paragraph [ref=e76]: +12.3% 지난달 대비
+            - generic [ref=e77]:
+              - generic [ref=e78]:
+                - generic [ref=e79]: 액션 카드
+                - generic [ref=e80]: CardFooter에 액션을 배치합니다.
+              - paragraph [ref=e82]: 내용 영역입니다.
+              - generic [ref=e83]:
+                - button "확인" [ref=e84] [cursor=pointer]
+                - button "취소" [ref=e85] [cursor=pointer]
+        - generic [ref=e86]:
+          - generic [ref=e87]:
+            - heading "Input & Label" [level=2] [ref=e88]
+            - paragraph [ref=e89]: 폼 입력 요소입니다. Label과 함께 htmlFor/id를 연결해 접근성을 확보합니다.
+          - generic [ref=e91]:
+            - generic [ref=e92]:
+              - generic [ref=e93]: 텍스트 입력
+              - textbox "텍스트 입력" [ref=e94]:
+                - /placeholder: 텍스트를 입력하세요
+            - generic [ref=e95]:
+              - generic [ref=e96]: 이메일
+              - textbox "이메일" [ref=e97]:
+                - /placeholder: you@example.com
+            - generic [ref=e98]:
+              - generic [ref=e99]: 비밀번호
+              - textbox "비밀번호" [ref=e100]
+            - generic [ref=e101]:
+              - generic [ref=e102]: 비활성화
+              - textbox "비활성화" [disabled]:
+                - /placeholder: 비활성화된 입력
+            - generic [ref=e103]:
+              - generic [ref=e104]: 오류 상태
+              - textbox "오류 상태" [ref=e105]:
+                - /placeholder: 오류가 있는 입력
+              - paragraph [ref=e106]: 이 필드는 필수입니다.
+            - generic [ref=e107]:
+              - generic [ref=e108]: 검색
+              - searchbox "검색" [ref=e109]
+        - generic [ref=e110]:
+          - generic [ref=e111]:
+            - heading "Tabs" [level=2] [ref=e112]
+            - paragraph [ref=e113]: 콘텐츠를 탭으로 구분합니다. defaultValue로 초기 탭을 지정합니다.
+          - generic [ref=e115]:
+            - tablist [ref=e116]:
+              - tab "개요" [selected] [ref=e117] [cursor=pointer]
+              - tab "분석" [ref=e118] [cursor=pointer]
+              - tab "설정" [ref=e119] [cursor=pointer]
+            - tabpanel "개요" [ref=e120]:
+              - generic [ref=e121]:
+                - generic [ref=e122]:
+                  - generic [ref=e123]: 개요 탭
+                  - generic [ref=e124]: 전체 현황을 한눈에 확인합니다.
+                - paragraph [ref=e126]: 개요 탭의 콘텐츠 영역입니다.
+        - generic [ref=e127]:
+          - generic [ref=e128]:
+            - heading "Avatar" [level=2] [ref=e129]
+            - paragraph [ref=e130]: 사용자 프로필 이미지를 표시합니다. 이미지가 없으면 AvatarFallback이 표시됩니다.
+          - generic [ref=e132]:
+            - generic [ref=e133]:
+              - generic [ref=e135]: SM
+              - generic [ref=e136]: Small
+            - generic [ref=e137]:
+              - generic [ref=e139]: MD
+              - generic [ref=e140]: Default
+            - generic [ref=e141]:
+              - generic [ref=e143]: LG
+              - generic [ref=e144]: Large
+            - generic [ref=e145]:
+              - generic [ref=e147]: XL
+              - generic [ref=e148]: XLarge
+            - generic [ref=e149]:
+              - generic [ref=e150]:
+                - generic [ref=e152]: A
+                - generic [ref=e154]: B
+                - generic [ref=e156]: C
+              - generic [ref=e157]: Avatar Group
+        - generic [ref=e158]:
+          - generic [ref=e159]:
+            - heading "Dropdown Menu" [level=2] [ref=e160]
+            - paragraph [ref=e161]: 클릭 시 드롭다운 메뉴가 나타납니다. DropdownMenuTrigger로 트리거 요소를 지정합니다.
+          - button "김 내 계정" [ref=e163] [cursor=pointer]:
+            - generic [ref=e165]: 김
+            - text: 내 계정
+        - generic [ref=e166]:
+          - generic [ref=e167]:
+            - heading "Toast (Sonner)" [level=2] [ref=e168]
+            - paragraph [ref=e169]: 알림 메시지를 화면 하단에 표시합니다. 루트 레이아웃에 Toaster 컴포넌트가 필요합니다.
+          - generic [ref=e171]:
+            - button "기본" [ref=e172] [cursor=pointer]
+            - button "성공" [ref=e173] [cursor=pointer]
+            - button "오류" [ref=e174] [cursor=pointer]
+            - button "경고" [ref=e175] [cursor=pointer]
+            - button "정보" [ref=e176] [cursor=pointer]
+            - button "로딩 → 완료" [ref=e177] [cursor=pointer]
+  - contentinfo [ref=e178]:
+    - generic [ref=e179]:
+      - generic [ref=e180]:
+        - img [ref=e181]
+        - generic [ref=e183]: Next.js Starter Kit
+      - generic [ref=e184]:
+        - link "GitHub" [ref=e185] [cursor=pointer]:
+          - /url: https://github.com
+        - link "Docs" [ref=e186] [cursor=pointer]:
+          - /url: /showcase
+      - paragraph [ref=e187]: © 2026 Next.js Starter Kit. MIT License.
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e193] [cursor=pointer]:
+    - img [ref=e194]

@@ -1,0 +1,98 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Next.js Starter Kit" [ref=e4] [cursor=pointer]:
+        - /url: /
+        - img [ref=e5]
+        - generic [ref=e7]: Next.js Starter Kit
+      - navigation [ref=e8]:
+        - link "Home" [ref=e9] [cursor=pointer]:
+          - /url: /
+        - link "Dashboard" [ref=e10] [cursor=pointer]:
+          - /url: /dashboard
+        - link "Showcase" [ref=e11] [cursor=pointer]:
+          - /url: /showcase
+        - link "예제 모음" [ref=e12] [cursor=pointer]:
+          - /url: /examples
+      - button "테마 전환" [ref=e14] [cursor=pointer]:
+        - img
+  - main [ref=e15]:
+    - generic [ref=e16]:
+      - generic [ref=e17]:
+        - link "예제 모음으로" [ref=e18] [cursor=pointer]:
+          - /url: /examples
+          - img
+          - text: 예제 모음으로
+        - generic [ref=e19]: Data
+        - heading "데이터 페칭" [level=1] [ref=e20]
+        - paragraph [ref=e21]: setTimeout으로 API 호출을 시뮬레이션하여 로딩 상태, 에러 처리, 페이지네이션 패턴을 확인하세요.
+      - generic [ref=e22]:
+        - generic [ref=e23]:
+          - generic [ref=e24]:
+            - heading "로딩 스피너" [level=2] [ref=e25]
+            - paragraph [ref=e26]: 버튼 클릭 → 로딩 상태 → 데이터 표시 흐름입니다. Loader2 아이콘과 animate-spin을 활용합니다.
+          - generic [ref=e28]:
+            - button "데이터 불러오기" [ref=e29] [cursor=pointer]:
+              - img
+              - text: 데이터 불러오기
+            - paragraph [ref=e30]: 버튼을 클릭하면 데이터를 불러옵니다.
+        - generic [ref=e31]:
+          - generic [ref=e32]:
+            - heading "에러 처리" [level=2] [ref=e33]
+            - paragraph [ref=e34]: 50% 확률로 성공 또는 실패를 시뮬레이션합니다. idle/loading/success/error 4가지 상태를 처리합니다.
+          - generic [ref=e36]:
+            - button "요청 보내기 (50% 실패 확률)" [ref=e37] [cursor=pointer]
+            - paragraph [ref=e39]: 버튼을 클릭하면 요청을 시작합니다.
+        - generic [ref=e40]:
+          - generic [ref=e41]:
+            - heading "페이지네이션" [level=2] [ref=e42]
+            - paragraph [ref=e43]: 전체 23개 항목을 5개씩 나누어 표시합니다.
+          - generic [ref=e45]:
+            - generic [ref=e46]:
+              - generic [ref=e47]:
+                - generic [ref=e48]:
+                  - paragraph [ref=e49]: 항목 1
+                  - paragraph [ref=e50]: 이것은 항목 1의 설명입니다.
+                - generic [ref=e51]: 완료
+              - generic [ref=e52]:
+                - generic [ref=e53]:
+                  - paragraph [ref=e54]: 항목 2
+                  - paragraph [ref=e55]: 이것은 항목 2의 설명입니다.
+                - generic [ref=e56]: 진행 중
+              - generic [ref=e57]:
+                - generic [ref=e58]:
+                  - paragraph [ref=e59]: 항목 3
+                  - paragraph [ref=e60]: 이것은 항목 3의 설명입니다.
+                - generic [ref=e61]: 대기
+              - generic [ref=e62]:
+                - generic [ref=e63]:
+                  - paragraph [ref=e64]: 항목 4
+                  - paragraph [ref=e65]: 이것은 항목 4의 설명입니다.
+                - generic [ref=e66]: 완료
+              - generic [ref=e67]:
+                - generic [ref=e68]:
+                  - paragraph [ref=e69]: 항목 5
+                  - paragraph [ref=e70]: 이것은 항목 5의 설명입니다.
+                - generic [ref=e71]: 진행 중
+            - generic [ref=e72]:
+              - paragraph [ref=e73]: 전체 23개 중 1–5개 표시
+              - generic [ref=e74]:
+                - button [disabled]:
+                  - img
+                - generic [ref=e75]: 1 / 5
+                - button [ref=e76] [cursor=pointer]:
+                  - img
+  - contentinfo [ref=e77]:
+    - generic [ref=e78]:
+      - generic [ref=e79]:
+        - img [ref=e80]
+        - generic [ref=e82]: Next.js Starter Kit
+      - generic [ref=e83]:
+        - link "GitHub" [ref=e84] [cursor=pointer]:
+          - /url: https://github.com
+        - link "Docs" [ref=e85] [cursor=pointer]:
+          - /url: /showcase
+      - paragraph [ref=e86]: © 2026 Next.js Starter Kit. MIT License.
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e92] [cursor=pointer]:
+    - img [ref=e93]

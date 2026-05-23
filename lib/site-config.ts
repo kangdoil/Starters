@@ -13,5 +13,6 @@ export const siteConfig: SiteConfig = {
     { title: 'Home', href: '/' },
     { title: 'Dashboard', href: '/dashboard' },
     { title: 'Showcase', href: '/showcase' },
+    { title: '예제 모음', href: '/examples' },
   ],
 };

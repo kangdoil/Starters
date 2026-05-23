@@ -1,0 +1,110 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Next.js Starter Kit" [ref=e4] [cursor=pointer]:
+        - /url: /
+        - img [ref=e5]
+        - generic [ref=e7]: Next.js Starter Kit
+      - navigation [ref=e8]:
+        - link "Home" [ref=e9] [cursor=pointer]:
+          - /url: /
+        - link "Dashboard" [ref=e10] [cursor=pointer]:
+          - /url: /dashboard
+        - link "Showcase" [ref=e11] [cursor=pointer]:
+          - /url: /showcase
+        - link "예제 모음" [ref=e12] [cursor=pointer]:
+          - /url: /examples
+      - button "테마 전환" [ref=e14] [cursor=pointer]:
+        - img
+  - main [ref=e15]:
+    - generic [ref=e16]:
+      - generic [ref=e17]:
+        - link "예제 모음으로" [ref=e18] [cursor=pointer]:
+          - /url: /examples
+          - img
+          - text: 예제 모음으로
+        - generic [ref=e19]: Form
+        - heading "폼 예제" [level=1] [ref=e20]
+        - paragraph [ref=e21]: useState와 HTML 유효성 검사를 활용한 다양한 폼 구현 패턴입니다. 외부 라이브러리 없이 직접 구현합니다.
+      - generic [ref=e22]:
+        - generic [ref=e23]:
+          - generic [ref=e24]:
+            - heading "로그인 폼" [level=2] [ref=e25]
+            - paragraph [ref=e26]: 이메일 형식 확인, 최소 길이 검사 등 기본 유효성 검사를 포함합니다.
+          - generic [ref=e30]:
+            - generic [ref=e31]:
+              - generic [ref=e32]: 이메일
+              - textbox "이메일" [ref=e33]:
+                - /placeholder: you@example.com
+            - generic [ref=e34]:
+              - generic [ref=e35]: 비밀번호
+              - textbox "비밀번호" [ref=e36]:
+                - /placeholder: 8자 이상
+            - button "로그인" [ref=e37] [cursor=pointer]
+        - generic [ref=e38]:
+          - generic [ref=e39]:
+            - heading "회원가입 폼" [level=2] [ref=e40]
+            - paragraph [ref=e41]: 비밀번호 일치 여부를 포함한 다중 필드 유효성 검사 예제입니다.
+          - generic [ref=e45]:
+            - generic [ref=e46]:
+              - generic [ref=e47]:
+                - generic [ref=e48]: 이름
+                - textbox "이름" [ref=e49]:
+                  - /placeholder: 홍길동
+              - generic [ref=e50]:
+                - generic [ref=e51]: 이메일
+                - textbox "이메일" [ref=e52]:
+                  - /placeholder: you@example.com
+              - generic [ref=e53]:
+                - generic [ref=e54]: 비밀번호
+                - textbox "비밀번호" [ref=e55]:
+                  - /placeholder: 8자 이상
+              - generic [ref=e56]:
+                - generic [ref=e57]: 비밀번호 확인
+                - textbox "비밀번호 확인" [ref=e58]:
+                  - /placeholder: 비밀번호 재입력
+            - button "회원가입" [ref=e59] [cursor=pointer]
+        - generic [ref=e60]:
+          - generic [ref=e61]:
+            - heading "검색 폼" [level=2] [ref=e62]
+            - paragraph [ref=e63]: 입력값으로 정적 배열을 필터링하는 실시간 검색 예제입니다.
+          - generic [ref=e65]:
+            - generic [ref=e66]:
+              - generic [ref=e67]: 검색어
+              - searchbox "검색어" [ref=e68]
+            - paragraph [ref=e69]: 검색어를 입력하면 결과가 실시간으로 표시됩니다.
+        - generic [ref=e70]:
+          - generic [ref=e71]:
+            - heading "태그 입력 폼" [level=2] [ref=e72]
+            - paragraph [ref=e73]: Enter 키로 태그를 추가하고 × 버튼으로 제거하는 동적 입력 예제입니다.
+          - generic [ref=e75]:
+            - generic [ref=e76]:
+              - generic [ref=e77]: 태그 추가
+              - generic [ref=e78]:
+                - textbox "태그 추가" [ref=e79]:
+                  - /placeholder: 태그 입력 후 Enter
+                - button "추가" [ref=e80] [cursor=pointer]
+            - generic [ref=e81]:
+              - generic [ref=e82]:
+                - text: Next.js
+                - button "Next.js 제거" [ref=e83] [cursor=pointer]:
+                  - img [ref=e84]
+              - generic [ref=e87]:
+                - text: TypeScript
+                - button "TypeScript 제거" [ref=e88] [cursor=pointer]:
+                  - img [ref=e89]
+  - contentinfo [ref=e92]:
+    - generic [ref=e93]:
+      - generic [ref=e94]:
+        - img [ref=e95]
+        - generic [ref=e97]: Next.js Starter Kit
+      - generic [ref=e98]:
+        - link "GitHub" [ref=e99] [cursor=pointer]:
+          - /url: https://github.com
+        - link "Docs" [ref=e100] [cursor=pointer]:
+          - /url: /showcase
+      - paragraph [ref=e101]: © 2026 Next.js Starter Kit. MIT License.
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e107] [cursor=pointer]:
+    - img [ref=e108]
+  - alert [ref=e111]
